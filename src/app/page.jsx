@@ -9,8 +9,8 @@ const page = () => {
     <div>
       <ul>
         <Link href={"/"}> <li> Home </li> </Link>
-        <Link href={"/"}> <li> About </li> </Link>
-        <Link href={"/"}> <li> Contact </li> </Link>           
+        <Link href={"/about"}> <li> About </li> </Link>
+        <Link href={"/contact"}> <li> Contact </li> </Link>           
       </ul>
       <button onClick={() => router.push("/about")} className='bg-green-400 py-2 ml-2.5 rounded-md '>
         go to About 
